@@ -1,9 +1,9 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.5",
   "file": "QuestionBankHelper.zip",
-  "size": 12902872,
-  "sha256": "aabea45dd0cb6706f92a7c0770c926c130f542e420af372db1555ee31579101d",
+  "size": 12903181,
+  "sha256": "f43ec6f45b1cdddc445ee374d0f6c700dbdee23a0cbc03e9a094edb735124b53",
   "files": 1,
   "notes": "支持在应用内检查并安装更新（设置 → 版本与更新）。",
-  "date": "2026-12-07T18:57:40"
+  "date": "2026-12-07T19:00:26"
 }
