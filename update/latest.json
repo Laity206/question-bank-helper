@@ -1,9 +1,9 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "file": "QuestionBankHelper.zip",
-  "size": 12745901,
-  "sha256": "8aef48f09ad46f67f44ec5d5078600ed76971ad9e4636749ec0e3f976d2a1cfd",
+  "size": 12746122,
+  "sha256": "739d9d05c62dcc51a6b92d8c78e6c39b6772bb292bca72f6218528eb23cf4ec9",
   "files": 1,
-  "notes": "程序不再内置任何题库，改为全部手动导入（题库 JSON 放在程序目录）",
-  "date": "2026-12-09T12:41:59"
+  "notes": "修复个别情况下启动后窗口只剩一条细条的问题",
+  "date": "2026-12-09T12:51:25"
 }
