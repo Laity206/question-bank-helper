@@ -1,9 +1,9 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "file": "QuestionBankHelper.zip",
-  "size": 12907621,
-  "sha256": "9b79602e4cd1277acdc2c90d22ecd2a4e2f11841656ed3f105f44c182c7edeab",
+  "size": 12745901,
+  "sha256": "8aef48f09ad46f67f44ec5d5078600ed76971ad9e4636749ec0e3f976d2a1cfd",
   "files": 1,
-  "notes": "题库改为按需导入（不再内置断层解剖学）",
-  "date": "2026-12-09T12:40:11"
+  "notes": "程序不再内置任何题库，改为全部手动导入（题库 JSON 放在程序目录）",
+  "date": "2026-12-09T12:41:59"
 }
