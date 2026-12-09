@@ -1,9 +1,9 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "file": "QuestionBankHelper.zip",
-  "size": 12746122,
-  "sha256": "739d9d05c62dcc51a6b92d8c78e6c39b6772bb292bca72f6218528eb23cf4ec9",
+  "size": 12746357,
+  "sha256": "e68bb1d62dbbd1fcaf6700ee8b4fb3fa561e2e5e607ce6f5e41e78cb6dcbfb52",
   "files": 1,
-  "notes": "修复个别情况下启动后窗口只剩一条细条的问题",
-  "date": "2026-12-09T12:51:25"
+  "notes": "修复启动后窗口可能只剩一条细条的问题",
+  "date": "2026-12-09T12:54:09"
 }
